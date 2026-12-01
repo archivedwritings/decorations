@@ -1,5 +1,3 @@
-#01                                                                                                                          01/12/2026 
-
 # 🎉 OhSINT Badge Earned
 
 Excited to share another milestone in my continuous learning journey! 🚀
@@ -11,3 +9,8 @@ Looking forward to learning more, progressing continuously, and celebrating many
 ## 🏅 Badge
 
 [View my OhSINT badge](https://tryhackme.com/archived.writings/badges/ohsint)
+
+
+
+
+# 01/12/2026 
