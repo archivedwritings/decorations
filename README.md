@@ -9,16 +9,20 @@ I am an Aspiring Cyber Threat Intelligence Analyst passionate about cybersecurit
 -Critical Infrastructure Protection
 -Geospatial Intelligence (GEOINT)
 -Open-Source Intelligence (OSINT)
+
+
 🛠️ Technical Skills
 -SIEM: Splunk
 -Programming: Python
 -Operating System: Linux
-🏆 Achievements
 
+
+🏆 Achievements
 A showcase of my certifications, training programs, workshops, and other accomplishments reflecting my continuous learning and professional development.
 
-🚀 Career Objective
 
+🚀 Career Objective
 Continuously developing my technical and analytical skills to contribute to the Cyber Threat Intelligence domain and strengthen cybersecurity resilience.
+
 
 Learning continuously. Growing consistently. Securing the digital world.
