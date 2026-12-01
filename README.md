@@ -8,7 +8,7 @@ Looking forward to learning more, progressing continuously, and celebrating many
 
 ## 🏅 Badge
 
-[View my OhSINT badge](https://tryhackme.com/archived.writings/badges/ohsint)
+[View badge](https://tryhackme.com/archived.writings/badges/ohsint)
 
 
 
