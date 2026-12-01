@@ -4,15 +4,15 @@ Welcome to my repository! This is a collection of achievements, certifications, 
 
 I am an Aspiring Cyber Threat Intelligence Analyst passionate about cybersecurity, threat intelligence, and protecting critical infrastructure.
 
-🎯 Areas of Interest
-Cyber Threat Intelligence (CTI)
-Critical Infrastructure Protection
-Geospatial Intelligence (GEOINT)
-Open-Source Intelligence (OSINT)
+🎯 Areas of Interest: 
+-Cyber Threat Intelligence (CTI)
+-Critical Infrastructure Protection
+-Geospatial Intelligence (GEOINT)
+-Open-Source Intelligence (OSINT)
 🛠️ Technical Skills
-SIEM: Splunk
-Programming: Python
-Operating System: Linux
+-SIEM: Splunk
+-Programming: Python
+-Operating System: Linux
 🏆 Achievements
 
 A showcase of my certifications, training programs, workshops, and other accomplishments reflecting my continuous learning and professional development.
